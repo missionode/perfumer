@@ -1,0 +1,25 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "units": {
+    "drops": { "toML": 0.05 }
+  },
+  "materials": {
+    "lavender": { "density": 0.885 },
+    "lemongrass": { "density": 0.898 },
+    "jasmine": { "density": 0.942 },
+    "orange": { "density": 0.842 },
+    "rose": { "density": 0.850 },
+    "ylang-ylang": { "density": 0.906 },
+    "peppermint": { "density": 0.900 },
+    "tea-tree": { "density": 0.885 },
+    "citronella": { "density": 0.887 },
+    "rosemary": { "density": 0.908 },
+    "eucalyptus": { "density": 0.912 },
+    "lemon": { "density": 0.849 },
+    "mogra": { "density": 0.940 },
+    "sandalwood": { "density": 0.965 },
+    "cedarwood": { "density": 0.950 },
+    "default": { "density": 0.900 }
+  }
+}

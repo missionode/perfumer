@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "families": {
+    "Citrus": { "color": "#FFD700", "materials": ["lemon", "orange", "lemongrass"] },
+    "Floral": { "color": "#FFB6C1", "materials": ["rose", "jasmine", "mogra", "ylang-ylang", "lavender"] },
+    "Woody": { "color": "#8B4513", "materials": ["sandalwood", "cedarwood"] },
+    "Herbal": { "color": "#90EE90", "materials": ["lavender", "rosemary", "peppermint", "eucalyptus", "tea-tree"] },
+    "Fresh": { "color": "#AFEEEE", "materials": ["citronella"] },
+    "Oriental": { "color": "#8B0000", "materials": [] },
+    "Spicy": { "color": "#DC143C", "materials": [] },
+    "Aquatic": { "color": "#00CED1", "materials": [] },
+    "Resinous": { "color": "#CD853F", "materials": [] },
+    "Gourmand": { "color": "#DDA0DD", "materials": [] }
+  }
+}

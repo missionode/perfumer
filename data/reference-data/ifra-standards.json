@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "source": "IFRA Standards",
+  "standards": [
+    { "materialID": "lavender", "commonName": "Lavender Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "lemongrass", "commonName": "Lemongrass Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "jasmine", "commonName": "Jasmine Absolute", "maxSafe": 2, "warnings": ["Potent - use sparingly"] },
+    { "materialID": "orange", "commonName": "Sweet Orange Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "rose", "commonName": "Rose Absolute", "maxSafe": 2, "warnings": ["Expensive - use sparingly"] },
+    { "materialID": "ylang-ylang", "commonName": "Ylang-Ylang Oil", "maxSafe": 10, "warnings": ["Can cause headaches in high concentrations"] },
+    { "materialID": "peppermint", "commonName": "Peppermint Oil", "maxSafe": 5.4, "warnings": ["Avoid eye area", "Strong cooling effect"] },
+    { "materialID": "tea-tree", "commonName": "Tea Tree Oil", "maxSafe": 15, "warnings": ["Medicinal scent"] },
+    { "materialID": "citronella", "commonName": "Citronella Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "rosemary", "commonName": "Rosemary Oil", "maxSafe": 16.5, "warnings": [] },
+    { "materialID": "eucalyptus", "commonName": "Eucalyptus Oil", "maxSafe": 65, "warnings": ["Very strong - use sparingly"] },
+    { "materialID": "lemon", "commonName": "Lemon Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "mogra", "commonName": "Mogra (Jasmine Sambac)", "maxSafe": 2, "warnings": ["Potent floral"] },
+    { "materialID": "sandalwood", "commonName": "Sandalwood Oil", "maxSafe": 100, "warnings": [] },
+    { "materialID": "cedarwood", "commonName": "Cedarwood Atlas Oil", "maxSafe": 100, "warnings": [] }
+  ]
+}

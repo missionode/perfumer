@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "definitions": {
+    "Top": { "longevity": "5-30 minutes", "purpose": "First impression" },
+    "Middle": { "longevity": "30 min - 2 hours", "purpose": "Heart of fragrance" },
+    "Base": { "longevity": "2-8+ hours", "purpose": "Foundation and longevity" }
+  },
+  "classifications": {
+    "Top": ["lemon", "orange", "lemongrass", "citronella", "peppermint", "eucalyptus", "tea-tree"],
+    "Middle": ["lavender", "rosemary", "jasmine", "mogra", "rose", "ylang-ylang"],
+    "Base": ["sandalwood", "cedarwood"]
+  },
+  "idealRatios": {
+    "classic": { "top": 30, "middle": 50, "base": 20 }
+  }
+}

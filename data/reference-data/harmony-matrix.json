@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "categoryHarmony": {
+    "Citrus": { "Citrus": 8, "Floral": 9, "Woody": 7, "Herbal": 8, "Fresh": 9, "Oriental": 6, "Spicy": 6, "Aquatic": 9, "Resinous": 5, "Gourmand": 5 },
+    "Floral": { "Citrus": 9, "Floral": 7, "Woody": 9, "Herbal": 6, "Fresh": 8, "Oriental": 8, "Spicy": 7, "Aquatic": 7, "Resinous": 6, "Gourmand": 7 },
+    "Woody": { "Citrus": 7, "Floral": 9, "Woody": 8, "Herbal": 7, "Fresh": 6, "Oriental": 10, "Spicy": 8, "Aquatic": 5, "Resinous": 9, "Gourmand": 7 },
+    "Herbal": { "Citrus": 8, "Floral": 6, "Woody": 7, "Herbal": 7, "Fresh": 9, "Oriental": 5, "Spicy": 7, "Aquatic": 7, "Resinous": 6, "Gourmand": 4 },
+    "Fresh": { "Citrus": 9, "Floral": 8, "Woody": 6, "Herbal": 9, "Fresh": 8, "Oriental": 4, "Spicy": 5, "Aquatic": 10, "Resinous": 4, "Gourmand": 5 }
+  },
+  "materialHarmony": {
+    "lavender": { "lemon": 10, "orange": 8, "rosemary": 8, "rose": 7, "jasmine": 6, "ylang-ylang": 6, "sandalwood": 8, "cedarwood": 8, "eucalyptus": 7, "tea-tree": 5, "peppermint": 7 },
+    "rose": { "sandalwood": 10, "jasmine": 8, "ylang-ylang": 7, "lemon": 7, "orange": 7, "cedarwood": 8, "tea-tree": 3, "eucalyptus": 4, "peppermint": 4 },
+    "jasmine": { "sandalwood": 10, "ylang-ylang": 8, "orange": 7, "rose": 8, "cedarwood": 7, "tea-tree": 2, "eucalyptus": 3, "peppermint": 3 },
+    "lemon": { "lavender": 10, "orange": 9, "rosemary": 8, "peppermint": 8, "eucalyptus": 7, "tea-tree": 7, "citronella": 8, "lemongrass": 9 },
+    "sandalwood": { "rose": 10, "jasmine": 10, "ylang-ylang": 9, "lavender": 8, "cedarwood": 8, "lemon": 7, "peppermint": 5, "eucalyptus": 5 },
+    "peppermint": { "eucalyptus": 8, "rosemary": 8, "tea-tree": 7, "lemon": 8, "lavender": 7, "citronella": 7, "rose": 4, "jasmine": 3, "ylang-ylang": 3 }
+  }
+}

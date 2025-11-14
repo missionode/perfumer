@@ -1,0 +1,19 @@
+/* Admin Panel Styles */
+.admin-panel { background: white; padding: var(--space-6); border-radius: var(--border-radius-lg); box-shadow: var(--shadow-md); }
+.admin-section { margin-bottom: var(--space-8); padding-bottom: var(--space-6); border-bottom: var(--border-width) solid var(--color-border); }
+.admin-section:last-child { border-bottom: none; margin-bottom: 0; }
+.admin-section h3 { font-size: var(--text-xl); font-weight: var(--font-semibold); margin-bottom: var(--space-4); }
+.data-version { display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); background: var(--color-primary-pale); color: var(--color-primary-dark); border-radius: var(--border-radius-full); font-size: var(--text-sm); font-weight: var(--font-medium); }
+.update-available { background: var(--color-warning-bg); color: var(--color-warning); }
+.editor-modal { max-width: 900px; }
+.editor-table { width: 100%; margin-top: var(--space-4); }
+.editor-table th, .editor-table td { padding: var(--space-2); text-align: left; border-bottom: var(--border-width) solid var(--color-border-light); }
+.editor-table input[type="number"], .editor-table input[type="text"] { width: 100%; padding: var(--space-1); border: var(--border-width) solid var(--color-border); border-radius: var(--border-radius-sm); }
+.library-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--space-4); }
+.formula-card { background: white; border-radius: var(--border-radius-lg); box-shadow: var(--shadow-sm); padding: var(--space-5); transition: all var(--transition-fast); cursor: pointer; }
+.formula-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.formula-card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: var(--space-3); }
+.formula-name { font-size: var(--text-lg); font-weight: var(--font-semibold); color: var(--color-text-primary); }
+.formula-date { font-size: var(--text-xs); color: var(--color-text-tertiary); }
+.formula-ingredients { font-size: var(--text-sm); color: var(--color-text-secondary); margin-bottom: var(--space-3); }
+.formula-score { display: flex; align-items: center; gap: var(--space-2); }

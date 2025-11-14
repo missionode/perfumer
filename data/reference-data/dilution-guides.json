@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "productTypes": {
+    "perfume-extract": { "name": "Perfume Extract", "concentration": 30, "longevity": "8-24 hours" },
+    "eau-de-parfum": { "name": "Eau de Parfum", "concentration": 17, "longevity": "4-8 hours" },
+    "eau-de-toilette": { "name": "Eau de Toilette", "concentration": 10, "longevity": "2-4 hours" },
+    "eau-de-cologne": { "name": "Eau de Cologne", "concentration": 3, "longevity": "1-2 hours" },
+    "body-spray": { "name": "Body Spray", "concentration": 2, "longevity": "30 min - 1 hour" },
+    "candle": { "name": "Scented Candle", "concentration": 8, "longevity": "While burning" }
+  }
+}

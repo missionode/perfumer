@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-11-12",
+  "totalMaterials": 15,
+  "materials": [
+    { "id": "lavender", "name": "Lavender", "category": "Herbal", "noteType": "Middle", "strength": 6, "description": "Calming herbaceous floral" },
+    { "id": "lemongrass", "name": "Lemongrass", "category": "Citrus", "noteType": "Top", "strength": 8, "description": "Fresh lemony green" },
+    { "id": "jasmine", "name": "Jasmine", "category": "Floral", "noteType": "Middle", "strength": 9, "description": "Rich indolic floral" },
+    { "id": "orange", "name": "Sweet Orange", "category": "Citrus", "noteType": "Top", "strength": 5, "description": "Sweet fruity citrus" },
+    { "id": "rose", "name": "Rose", "category": "Floral", "noteType": "Middle", "strength": 9, "description": "Deep romantic floral" },
+    { "id": "ylang-ylang", "name": "Ylang-Ylang", "category": "Floral", "noteType": "Middle", "strength": 9, "description": "Sweet exotic floral" },
+    { "id": "peppermint", "name": "Peppermint", "category": "Herbal", "noteType": "Top", "strength": 8, "description": "Cool sharp minty" },
+    { "id": "tea-tree", "name": "Tea Tree", "category": "Herbal", "noteType": "Top", "strength": 7, "description": "Medicinal fresh" },
+    { "id": "citronella", "name": "Citronella", "category": "Fresh", "noteType": "Top", "strength": 7, "description": "Lemony grassy" },
+    { "id": "rosemary", "name": "Rosemary", "category": "Herbal", "noteType": "Middle", "strength": 7, "description": "Camphoraceous herbal" },
+    { "id": "eucalyptus", "name": "Eucalyptus", "category": "Herbal", "noteType": "Top", "strength": 9, "description": "Sharp camphoraceous" },
+    { "id": "lemon", "name": "Lemon", "category": "Citrus", "noteType": "Top", "strength": 6, "description": "Bright clean citrus" },
+    { "id": "mogra", "name": "Mogra (Jasmine Sambac)", "category": "Floral", "noteType": "Middle", "strength": 9, "description": "Sweet fresh jasmine" },
+    { "id": "sandalwood", "name": "Sandalwood", "category": "Woody", "noteType": "Base", "strength": 7, "description": "Creamy woody" },
+    { "id": "cedarwood", "name": "Cedarwood Atlas", "category": "Woody", "noteType": "Base", "strength": 6, "description": "Dry woody balsamic" }
+  ]
+}
